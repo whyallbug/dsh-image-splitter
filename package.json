@@ -1,0 +1,65 @@
+{
+  "name": "dsh-image-splitter",
+  "version": "0.1.0",
+  "description": "Splits oversized pasted, dropped, or picked images into tiles the DSH attachment pipeline accepts, so huge screenshots can be sent instead of being rejected with \"image sides must be at most N px\".",
+  "license": "MIT",
+  "author": "TODO: your name <you@example.com>",
+  "type": "module",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "image",
+    "split",
+    "tile",
+    "attachment",
+    "screenshot"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TODO/dsh-image-splitter.git"
+  },
+  "homepage": "https://github.com/TODO/dsh-image-splitter#readme",
+  "bugs": {
+    "url": "https://github.com/TODO/dsh-image-splitter/issues"
+  },
+  "engines": {
+    "dsh": ">=0.2.0-0 <0.3.0"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "README.zh.md",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "node test/pipeline.test.mjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}

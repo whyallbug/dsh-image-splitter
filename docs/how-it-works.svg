@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 350" width="880" height="350" role="img" aria-label="A 12000x3000 image rejected by the 10000px policy is cut into one overview tile plus six 2048px tiles">
+  <defs>
+    <marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M1 1l9 5-9 5" fill="none" stroke="#7a8493" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <!-- left: the image as it is -->
+    <text x="24" y="30" fill="#3c4553" font-size="15" font-weight="600">12000 × 3000 px screenshot</text>
+    <rect x="24" y="44" width="330" height="86" rx="8" fill="#eef2fb" stroke="#2d6cdf" stroke-width="2"/>
+    <g stroke="#c3cfe6" stroke-width="1">
+      <path d="M90 44v86M156 44v86M222 44v86M288 44v86"/>
+    </g>
+    <rect x="44" y="58" width="290" height="16" rx="3" fill="none" stroke="#2d6cdf" stroke-width="2"/>
+    <text x="24" y="158" fill="#c0392b" font-size="13" font-weight="600">✗ rejected: side 12000 &gt; 10000</text>
+    <text x="24" y="178" fill="#7a8493" font-size="12">“图片宽高不能超过 10000px，请缩小后重试”</text>
+
+    <!-- elbow arrow into the vertical centre of the output group -->
+    <path d="M360 87h74v104h46" fill="none" stroke="#7a8493" stroke-width="1.8" marker-end="url(#arrow)" stroke-linejoin="round"/>
+    <text x="376" y="76" fill="#7a8493" font-size="12">split</text>
+
+    <!-- right: overview + tiles -->
+    <text x="486" y="30" fill="#3c4553" font-size="15" font-weight="600">1 overview + 6 tiles, all accepted</text>
+    <rect x="486" y="44" width="310" height="34" rx="5" fill="#eef2fb" stroke="#2d6cdf" stroke-width="1.6"/>
+    <text x="641" y="66" fill="#3c4553" font-size="12" text-anchor="middle">1024 px overview</text>
+
+    <g fill="#eef2fb" stroke="#2d6cdf" stroke-width="1.6">
+      <rect x="486" y="92" width="86" height="86" rx="5"/>
+      <rect x="598" y="92" width="86" height="86" rx="5"/>
+      <rect x="710" y="92" width="86" height="86" rx="5"/>
+      <rect x="486" y="204" width="86" height="86" rx="5"/>
+      <rect x="598" y="204" width="86" height="86" rx="5"/>
+      <rect x="710" y="204" width="86" height="86" rx="5"/>
+    </g>
+    <g fill="#7a8493" font-size="11" text-anchor="middle">
+      <text x="529" y="139">p01</text>
+      <text x="641" y="139">p02</text>
+      <text x="753" y="139">p03</text>
+      <text x="529" y="251">p04</text>
+      <text x="641" y="251">p05</text>
+      <text x="753" y="251">p06</text>
+    </g>
+    <text x="486" y="326" fill="#3c4553" font-size="12">each ≤ 2048 px — native detail, not resampled</text>
+  </g>
+</svg>

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Image Splitter",
+    "description": "Splits an oversized pasted, dropped, or picked image into tiles the attachment pipeline accepts, so large screenshots can be sent without the 10000px rejection."
+  }
+}
